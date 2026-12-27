@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Beras 5 kg",
+    "qty": 1,
+    "price": 68000
+  },
+  {
+    "id": 2,
+    "name": "Telur 1 kg",
+    "qty": 1,
+    "price": 29000
+  },
+  {
+    "id": 3,
+    "name": "Minyak goreng 1 L",
+    "qty": 2,
+    "price": 18000
+  }
+]
